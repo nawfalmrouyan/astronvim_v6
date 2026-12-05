@@ -4,7 +4,7 @@ if not vim.g.neovide then return end
 -- Font (uncomment and adjust to taste)
 -- vim.opt.guifont = "PragmataPro Nerd Font Mono:h16"
 -- vim.opt.guifont = "Pragmasevka Nerd Font Propo Condensed:h15"
--- vim.opt.guifont = "OpalBSD:h16:style=Semi-Condensed\\ Semi-Bold"
+vim.opt.guifont = "OpalBSD:h16:style=Semi-Condensed\\ Semi-Bold"
 
 vim.g.neovide_text_gamma = 0.9
 vim.g.neovide_text_contrast = 0.1
